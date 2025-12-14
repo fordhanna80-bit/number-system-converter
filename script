@@ -1,0 +1,19 @@
+function convert() {
+
+  const input = document.getElementById("inputNumber").value;
+
+  if (input === "" || isNaN(input)) {
+    alert("Please enter a valid decimal number!");
+    return;
+  }
+
+  const number = parseInt(input, 10);
+
+  const binary = number.toString(2);
+  const octal = number.toString(8);
+  const hex = number.toString(16).toUpperCase();
+
+  document.getElementById("binary").value = binary;
+  document.getElementById("octal").value = octal;
+  document.getElementById("hex").value = hex;
+}

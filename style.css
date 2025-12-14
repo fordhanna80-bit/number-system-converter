@@ -1,0 +1,117 @@
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Courier New", monospace;
+}
+
+body {
+  height: 100vh;
+  background: #0b0f14;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-image:
+    linear-gradient(#0f2f2f 1px, transparent 1px),
+    linear-gradient(90deg, #0f2f2f 1px, transparent 1px);
+  background-size: 30px 30px;
+}
+
+.container {
+  width: 380px;
+  padding: 35px;
+  background: #0e141b;
+  border-radius: 20px;
+  border: 1px solid #00ff9c;
+
+  /* Glow effect */
+  box-shadow:
+    0 15px 30px rgba(0, 255, 156, 0.35),
+    0 0 40px rgba(0, 255, 156, 0.25);
+
+  /* FLOATING ANIMATION */
+  animation: floating 4s ease-in-out infinite;
+}
+
+/* Keyframes for up-down floating */
+@keyframes floating {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+h1 {
+  text-align: center;
+  color: #00ff9c;
+  margin-bottom: 25px;
+}
+
+.input-label {
+  color: #00ff9c;
+  font-size: 14px;
+}
+
+#inputNumber {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid #00ff9c;
+  background: transparent;
+  color: #00ff9c;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  margin: 20px 0;
+  padding: 12px;
+  border-radius: 20px;
+  border: none;
+  background: #00ff9c;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #00e68a;
+}
+
+.result-box {
+  border: 2px dashed #00ff9c;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.row:last-child {
+  margin-bottom: 0;
+}
+
+.row span {
+  color: #00ff9c;
+}
+
+.row input {
+  width: 120px;
+  padding: 6px;
+  border-radius: 15px;
+  border: none;
+  text-align: center;
+  background: #fff;
+  color: #000;
+}
